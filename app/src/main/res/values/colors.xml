@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorSmoke">#CFCFCF</color>
+    <color name="colorWhiteSmoke">#F5F5F5</color>
+    <color name="colorBackground">#F4F6FA</color>
+    <color name="colorPrimary">#5B6CFF</color>
+    <color name="colorAvatar">#E8EAFF</color>
+    <color name="colorTextMain">#1F2430</color>
+    <color name="colorTextSecond">#7A8194</color>
+    <color name="colorStroke">#E3E6EE</color>
+    <color name="colorOffline">#B0B6C3</color>
+    <color name="colorOnline">#34C759</color>
+    <color name="colorDeparted">#FF9500</color>
+</resources>

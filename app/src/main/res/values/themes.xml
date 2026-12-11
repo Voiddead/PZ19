@@ -1,0 +1,22 @@
+<resources>
+    <style name="Theme.MyApplication1" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="BaseContainer">
+        <item name="android:layout_margin">5dp</item>
+    </style>
+
+    <style name="NameText" parent="BaseContainer">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/colorTextMain</item>
+    </style>
+
+    <style name="StateText" parent="BaseContainer">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/colorTextSecond</item>
+    </style>
+</resources>

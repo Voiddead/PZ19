@@ -1,0 +1,16 @@
+
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="save">Сохранить</string>
+    <string name="nameHint">Имя</string>
+    <string name="stateHint">Статус</string>
+    <string name="ageHint">Возраст</string>
+    <string name="chooseUser">Выберите пользователя</string>
+    <string name="contacts">Контакты</string>
+    <string name="profile">Профиль</string>
+    <string name="editing">Редактирование</string>
+    <string name="age">Возраст:</string>
+
+    <string name="CantSignInMessage">Неверный логин или пароль</string>
+    <string name="NullParametersMessage">Не все поля заполнены!</string>
+</resources>
